@@ -1,0 +1,2 @@
+Usage: ./txtconcat <output.txt> <input1.txt> [input2.txt ...]
+Example: ./txtconcat merged.txt part1.txt part2.txt part3.txt
